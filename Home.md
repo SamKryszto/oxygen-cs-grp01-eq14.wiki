@@ -45,9 +45,13 @@
 
 [Lien de la doc expliquant le pipeline de déploiement](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Pipeline-de-d%C3%A9ploiement)
 
-## Pre-commit git hooks
+## Pre-commit Git hooks
 
-[Lien de la doc expliquant le pipeline de déploiement](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Pipeline-de-d%C3%A9ploiement)
+[Lien de la doc expliquant les pre-commit Git hooks](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Pre%E2%80%90commit-Git-hooks)
+
+## Secrets
+
+[Lien de la doc expliquant les secrets CircleCI](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Pre%E2%80%90commit-Git-hooks)
 
 
 
