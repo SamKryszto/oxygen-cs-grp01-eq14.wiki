@@ -1,6 +1,6 @@
 ## Nos répertoires GitHub  
 
-[Lien vers le repo GitHub](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23)
+[Lien vers le repo GitHub](https://github.com/SamKryszto/oxygen-cs-grp01-eq14)
   
 [Lien vers le projet GitHub](https://github.com/users/SamKryszto/projects/1)
 
