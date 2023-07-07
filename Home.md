@@ -27,7 +27,7 @@
 
 ## Politiques de branches  
 
-[Lien de la doc expliquant le choix de la politique de branche](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Politique-de-branches)
+[Lien de la doc expliquant le choix de la politique de branche](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Politique-de-branches)
 
 ## Création de l’application 
 
