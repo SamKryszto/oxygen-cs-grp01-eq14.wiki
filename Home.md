@@ -19,7 +19,7 @@
 
 [Lien de la doc expliquant le choix des modèles Issue](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Mod%C3%A8les-%E2%80%90-Issue)
 
-[Lien de la doc expliquant le choix des modèles Pull Request](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Mod%C3%A8les-:-Pull-Request) 
+[Lien de la doc expliquant le choix des modèles Pull Request](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Mod%C3%A8les-:-Pull-Request) 
 
 ## Création des milestones 
 
