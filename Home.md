@@ -39,7 +39,7 @@
 
 ## Tests et démonstration  
 
-[Lien de la doc expliquant le choix de votre suite de test](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Tests-et-demonstration)
+[Lien de la doc expliquant le choix de votre suite de test](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Tests-et-D%C3%A9monstration)
 
 ## Pipeline de déploiement
 
