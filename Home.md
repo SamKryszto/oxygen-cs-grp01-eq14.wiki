@@ -9,7 +9,7 @@
 
 [Lien de la doc expliquant le choix des colonnes Kanban](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Colonnes-KANBAN)
 
-[Lien de la doc expliquant le choix des automatisations](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Choix-des-automatisations)
+[Lien de la doc expliquant le choix des automatisations](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Choix-des-automatisations)
 
 ## Création des étiquettes 
 
