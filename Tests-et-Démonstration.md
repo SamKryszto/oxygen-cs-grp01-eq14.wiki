@@ -10,3 +10,7 @@ les tests unitaires permettent de vérifier que les variables d'environnement on
 
 ## Étapes pour exécuter les tests
 
+Il faut d'abord avoir configuré l'environnement ([voir Création de l'application](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Cr%C3%A9ation-de-l'application))
+
+Dans le terminal du repositoire: 
+- pipenv run pytest
