@@ -51,7 +51,7 @@
 
 ## Secrets
 
-[Lien de la doc expliquant les secrets CircleCI](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Pre%E2%80%90commit-Git-hooks)
+[Lien de la doc expliquant les secrets CircleCI](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Secrets)
 
 
 
