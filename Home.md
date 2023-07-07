@@ -43,7 +43,7 @@
 
 ## Pipeline de déploiement
 
-[Lien de la doc expliquant le pipeline de déploiement](https://github.com/SamKryszto/Metrics-grp01-eq14/wiki/Pipeline-de-d%C3%A9ploiement)
+[Lien de la doc expliquant le pipeline de déploiement](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Pipeline-de-d%C3%A9ploiement)
 
 ## Pre-commit git hooks
 
