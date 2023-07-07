@@ -7,7 +7,7 @@
 
 ## Création d’un projet et du tableau Kanban dans GitHub 
 
-[Lien de la doc expliquant le choix des colonnes Kanban](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Colonnes-KANBAN)
+[Lien de la doc expliquant le choix des colonnes Kanban](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Colonnes-KANBAN)
 
 [Lien de la doc expliquant le choix des automatisations](https://github.com/SamKryszto/Oxgen-OS---Eq-14--E23/wiki/Choix-des-automatisations)
 
