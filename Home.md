@@ -59,7 +59,7 @@
 
 ## Graphana - Dashboards
 
-[Lien de la doc expliquant dashboards de graphana](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Deploiement-(Kubernetes))
+[Lien de la doc expliquant les dashboards de Graphana](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Graphana-%E2%80%90-Dashboards)
 
 
 
