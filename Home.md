@@ -53,7 +53,13 @@
 
 [Lien de la doc expliquant les secrets CircleCI](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Secrets)
 
+## Déploiement avec Kubernetes
 
+[Lien de la doc expliquant le déploiement sur Kubernetes](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Deploiement-(Kubernetes))
+
+## Graphana - Dashboards
+
+[Lien de la doc expliquant dashboards de graphana](https://github.com/SamKryszto/oxygen-cs-grp01-eq14/wiki/Deploiement-(Kubernetes))
 
 
 
